@@ -1,0 +1,21 @@
+body {
+    margin: 0;
+    background: black;
+    overflow: hidden;
+}
+
+#ui {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+}
+
+.letter {
+    position: absolute;
+    font-size: 22px;
+    font-weight: bold;
+    color: #ff4da6;
+    text-shadow: 0 0 8px #fff, 0 0 25px #ff0080;
+    transform-origin: center;
+    white-space: pre;
+}
